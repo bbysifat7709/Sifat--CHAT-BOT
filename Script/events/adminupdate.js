@@ -1,1 +1,201 @@
-const _0x9cdd51=_0x3e59;(function(_0x4ccae7,_0x23718f){const _0x107310=_0x3e59,_0x186958=_0x4ccae7();while(!![]){try{const _0x37d509=parseInt(_0x107310(0x1d8))/(-0x1263+-0x16dd+0x3b*0xb3)+-parseInt(_0x107310(0x1e9))/(-0x1dd1+0x25d0+0x199*-0x5)+-parseInt(_0x107310(0x1e5))/(-0xffe+-0x72e+0x4a3*0x5)*(-parseInt(_0x107310(0x213))/(0x36d+-0x129c*-0x1+-0x3*0x757))+-parseInt(_0x107310(0x240))/(-0x79e+0x22b7+-0x6c5*0x4)+parseInt(_0x107310(0x1ff))/(-0x1134+-0x18d5+-0x25*-0x123)+-parseInt(_0x107310(0x18a))/(-0x1f*0x4+0x2346+-0x22c3)*(-parseInt(_0x107310(0x16f))/(0x18fe+-0x1df3+0x4fd*0x1))+parseInt(_0x107310(0x1ab))/(-0xca7+-0x208*-0x7+-0x188);if(_0x37d509===_0x23718f)break;else _0x186958['push'](_0x186958['shift']());}catch(_0x33dd0b){_0x186958['push'](_0x186958['shift']());}}}(_0x2968,-0x7d8b7+-0x1c2ef*-0x3+-0xffd0f*-0x1),module[_0x9cdd51(0x216)][_0x9cdd51(0x1ac)]={'name':_0x9cdd51(0x1a9)+'e','eventType':[_0x9cdd51(0x1c4)+_0x9cdd51(0x21a),_0x9cdd51(0x1c4)+_0x9cdd51(0x1ee),_0x9cdd51(0x173)+_0x9cdd51(0x209),_0x9cdd51(0x1c4)+_0x9cdd51(0x1ef),_0x9cdd51(0x1c4)+_0x9cdd51(0x1b4),_0x9cdd51(0x1c4)+_0x9cdd51(0x248)],'version':_0x9cdd51(0x1a7),'credits':_0x9cdd51(0x264),'description':_0x9cdd51(0x1cf)+_0x9cdd51(0x1ae)+_0x9cdd51(0x176)+_0x9cdd51(0x18b)+_0x9cdd51(0x256),'envConfig':{'sendNoti':!![]}},module[_0x9cdd51(0x216)][_0x9cdd51(0x1f4)]=async function({event:_0x4fda58,api:_0x373643,Threads:_0x45a3ff,Users:_0x382871}){const _0x49147b=_0x9cdd51,_0x653039={'nZbOD':function(_0x27fd90,_0x548d17){return _0x27fd90*_0x548d17;},'RKGOj':function(_0x54809c,_0x5830a7){return _0x54809c(_0x5830a7);},'QoyAR':function(_0x56f00c,_0x4df3bf){return _0x56f00c+_0x4df3bf;},'DRnEV':_0x49147b(0x1ed)+'on','VUqyV':_0x49147b(0x253)+_0x49147b(0x1c2),'nLoGq':_0x49147b(0x193),'sjTCO':_0x49147b(0x237)+_0x49147b(0x25d),'VaihB':_0x49147b(0x196),'dizlU':_0x49147b(0x19e)+_0x49147b(0x1fb),'dsKVp':_0x49147b(0x1d2),'cOPQu':_0x49147b(0x263)+_0x49147b(0x20f),'YAgkG':_0x49147b(0x224),'jFBjL':_0x49147b(0x199)+_0x49147b(0x1af),'yqpBp':_0x49147b(0x250),'BakLm':_0x49147b(0x212)+_0x49147b(0x23c),'fVEoq':_0x49147b(0x171)+_0x49147b(0x260),'ohKmI':_0x49147b(0x245)+_0x49147b(0x1f9),'XwjPS':_0x49147b(0x1d3)+_0x49147b(0x262),'BgrZZ':_0x49147b(0x24c)+_0x49147b(0x18c),'QGrow':_0x49147b(0x1cb),'uskPg':_0x49147b(0x1a4)+_0x49147b(0x235),'TCkxv':_0x49147b(0x1c5)+_0x49147b(0x195),'KJSIz':_0x49147b(0x172)+_0x49147b(0x1bc),'oCDru':_0x49147b(0x189),'baBpo':_0x49147b(0x1fe)+_0x49147b(0x21b),'gsKvs':_0x49147b(0x239),'VMMwm':_0x49147b(0x22d)+_0x49147b(0x1f8),'bClvm':_0x49147b(0x206),'IFyLA':_0x49147b(0x1f5)+_0x49147b(0x17a),'hyLHs':_0x49147b(0x1ba),'FbXYj':_0x49147b(0x228)+_0x49147b(0x207),'XDsCI':_0x49147b(0x1cc),'GQejg':_0x49147b(0x257)+_0x49147b(0x1c9),'fnxFl':_0x49147b(0x1b2),'fgAXe':_0x49147b(0x246)+_0x49147b(0x269),'bQUnG':_0x49147b(0x266),'pLSSc':_0x49147b(0x25e)+_0x49147b(0x210),'YRjMG':_0x49147b(0x222),'ImZKi':_0x49147b(0x20b)+_0x49147b(0x24b),'ChIww':_0x49147b(0x259),'OxbKg':_0x49147b(0x18f)+_0x49147b(0x254),'bSRLE':_0x49147b(0x20d),'oxNNz':_0x49147b(0x225)+_0x49147b(0x233),'BUSVB':_0x49147b(0x255),'cuNIY':function(_0x5e8179,_0x275f53){return _0x5e8179(_0x275f53);},'JqYSf':_0x49147b(0x1c4)+_0x49147b(0x21a),'vPyOU':function(_0x133ec6){return _0x133ec6();},'MIFLF':function(_0x404fef,_0x238ded){return _0x404fef==_0x238ded;},'PraLI':_0x49147b(0x26b),'BTvAy':function(_0x5a1935,_0x180748){return _0x5a1935(_0x180748);},'RpzKA':_0x49147b(0x175)+'in','Qdqgm':function(_0x2b93a4,_0x1151ed){return _0x2b93a4(_0x1151ed);},'vAoQQ':_0x49147b(0x1c4)+_0x49147b(0x1ef),'YdNQk':function(_0x437ed2){return _0x437ed2();},'KGmlv':_0x49147b(0x1c4)+_0x49147b(0x1b4),'cqhXe':function(_0x192017){return _0x192017();},'SYUgP':function(_0x5ad5c9,_0x1646ef){return _0x5ad5c9===_0x1646ef;},'FTqYP':_0x49147b(0x1a2)+_0x49147b(0x18d),'odzqx':_0x49147b(0x218),'wxRxy':function(_0x51c74e,_0x88b52d){return _0x51c74e===_0x88b52d;},'CIuLD':_0x49147b(0x1a2)+_0x49147b(0x1c3),'kBbVm':function(_0xe9e209,_0xcd4760){return _0xe9e209/_0xcd4760;},'sjUNy':function(_0x4b1dab,_0x5e4170){return _0x4b1dab-_0x5e4170;},'WDxph':function(_0x2569e2,_0x40d619){return _0x2569e2*_0x40d619;},'UHDou':function(_0x337b99,_0x5e93ca){return _0x337b99-_0x5e93ca;},'qDOEA':function(_0xf49e15,_0x26f824){return _0xf49e15*_0x26f824;},'MvoSm':function(_0x27f671,_0x483227){return _0x27f671(_0x483227);},'JIgxs':_0x49147b(0x1c4)+_0x49147b(0x248),'UjWKa':function(_0x85f1f7){return _0x85f1f7();},'lGmMY':_0x49147b(0x1b8),'AlYNv':_0x49147b(0x1f2),'SgXPP':_0x49147b(0x173)+_0x49147b(0x209),'GVrHG':function(_0x5d0215){return _0x5d0215();},'bCyND':_0x49147b(0x177)+_0x49147b(0x1d9),'XBWNl':_0x49147b(0x1c4)+_0x49147b(0x1ee),'EEHri':function(_0x448700){return _0x448700();},'UdzsA':_0x49147b(0x230),'NwIRI':function(_0x368395,_0x2f1914,_0x158e4e){return _0x368395(_0x2f1914,_0x158e4e);}},_0xe233e8=_0x653039[_0x49147b(0x1bd)](require,'fs'),_0x206457=_0x653039[_0x49147b(0x1eb)](__dirname,_0x653039[_0x49147b(0x21f)]);!_0xe233e8[_0x49147b(0x252)](_0x206457)&&_0xe233e8[_0x49147b(0x265)+_0x49147b(0x17d)](_0x206457,JSON[_0x49147b(0x217)]({'rainbow':{'top':_0x653039[_0x49147b(0x16e)],'title':_0x653039[_0x49147b(0x214)],'bottom':_0x653039[_0x49147b(0x16e)],'icon':'ðŸŒˆ'},'red':{'top':_0x653039[_0x49147b(0x181)],'title':_0x653039[_0x49147b(0x267)],'bottom':_0x653039[_0x49147b(0x181)],'icon':'ðŸ”¥'},'blue':{'top':_0x653039[_0x49147b(0x244)],'title':_0x653039[_0x49147b(0x188)],'bottom':_0x653039[_0x49147b(0x244)],'icon':'ðŸ’™'},'pink':{'top':_0x653039[_0x49147b(0x17e)],'title':_0x653039[_0x49147b(0x1c0)],'bottom':_0x653039[_0x49147b(0x17e)],'icon':'ðŸŒ¸'},'gold':{'top':_0x653039[_0x49147b(0x25a)],'title':_0x653039[_0x49147b(0x1d6)],'bottom':_0x653039[_0x49147b(0x25a)],'icon':'âš¡'},'neon':{'top':_0x653039[_0x49147b(0x25f)],'title':_0x653039[_0x49147b(0x1fc)],'bottom':_0x653039[_0x49147b(0x25f)],'icon':'ðŸ’¡'},'cyber':{'top':_0x653039[_0x49147b(0x1dd)],'title':_0x653039[_0x49147b(0x261)],'bottom':_0x653039[_0x49147b(0x1dd)],'icon':'ðŸ¤–'},'diamond':{'top':_0x653039[_0x49147b(0x1f0)],'title':_0x653039[_0x49147b(0x1db)],'bottom':_0x653039[_0x49147b(0x1f0)],'icon':'ðŸ’Ž'},'fireworks':{'top':_0x653039[_0x49147b(0x24e)],'title':_0x653039[_0x49147b(0x17f)],'bottom':_0x653039[_0x49147b(0x24e)],'icon':'ðŸŽ†'},'galaxy':{'top':_0x653039[_0x49147b(0x1a5)],'title':_0x653039[_0x49147b(0x23e)],'bottom':_0x653039[_0x49147b(0x1a5)],'icon':'ðŸŒŒ'},'dragon':{'top':_0x653039[_0x49147b(0x191)],'title':_0x653039[_0x49147b(0x1a6)],'bottom':_0x653039[_0x49147b(0x191)],'icon':'ðŸ‰'},'skull':{'top':_0x653039[_0x49147b(0x16d)],'title':_0x653039[_0x49147b(0x22b)],'bottom':_0x653039[_0x49147b(0x16d)],'icon':'ðŸ’€'},'samurai':{'top':_0x653039[_0x49147b(0x23a)],'title':_0x653039[_0x49147b(0x249)],'bottom':_0x653039[_0x49147b(0x23a)],'icon':'âš”ï¸'},'toxic':{'top':_0x653039[_0x49147b(0x1c6)],'title':_0x653039[_0x49147b(0x1bb)],'bottom':_0x653039[_0x49147b(0x1c6)],'icon':'â˜£ï¸'},'matrix':{'top':_0x653039[_0x49147b(0x251)],'title':_0x653039[_0x49147b(0x234)],'bottom':_0x653039[_0x49147b(0x251)],'icon':'ðŸŸ©'},'space':{'top':_0x653039[_0x49147b(0x185)],'title':_0x653039[_0x49147b(0x1df)],'bottom':_0x653039[_0x49147b(0x185)],'icon':'ðŸš€'},'ice':{'top':_0x653039[_0x49147b(0x1b1)],'title':_0x653039[_0x49147b(0x198)],'bottom':_0x653039[_0x49147b(0x1b1)],'icon':'â„ï¸'},'rose':{'top':_0x653039[_0x49147b(0x1c8)],'title':_0x653039[_0x49147b(0x20a)],'bottom':_0x653039[_0x49147b(0x1c8)],'icon':'ðŸŒ¹'},'king':{'top':_0x653039[_0x49147b(0x1f1)],'title':_0x653039[_0x49147b(0x236)],'bottom':_0x653039[_0x49147b(0x1f1)],'icon':'ðŸ‘‘'},'ninja':{'top':_0x653039[_0x49147b(0x184)],'title':_0x653039[_0x49147b(0x221)],'bottom':_0x653039[_0x49147b(0x184)],'icon':'ðŸ¥·'}},null,-0x56b+-0x430+0x6b*0x17));let _0x4e8317=JSON[_0x49147b(0x23d)](_0xe233e8[_0x49147b(0x24f)+'nc'](_0x206457));function _0x26f634(){const _0x560ca8=_0x49147b,_0xbc5f0c=Object[_0x560ca8(0x211)](_0x4e8317);return _0x4e8317[_0xbc5f0c[Math[_0x560ca8(0x1d5)](_0x653039[_0x560ca8(0x1e8)](Math[_0x560ca8(0x1d1)](),_0xbc5f0c[_0x560ca8(0x1cd)]))]];}async function _0x3d9a7b(_0x2dd050){const _0x246099=_0x49147b,_0x5027a9=await _0x382871[_0x246099(0x1a0)+'r'](_0x2dd050);return{'text':_0x246099(0x179)+_0x5027a9+'\x20âœ¨','mentions':[{'tag':'@'+_0x5027a9,'id':_0x2dd050}]};}const {threadID:_0x22aac0,logMessageType:_0x2eefc9,logMessageData:_0x755939}=_0x4fda58,{setData:_0x59e792,getData:_0x46c2dc}=_0x45a3ff;let _0x12ecc9=(await _0x653039[_0x49147b(0x1e3)](_0x46c2dc,_0x22aac0))[_0x49147b(0x220)]||{};try{switch(_0x2eefc9){case _0x653039[_0x49147b(0x1f6)]:{const _0x104a0a=_0x653039[_0x49147b(0x24d)](_0x26f634);if(_0x653039[_0x49147b(0x1ad)](_0x755939[_0x49147b(0x174)+'T'],_0x653039[_0x49147b(0x1b0)])){_0x12ecc9[_0x49147b(0x1b6)][_0x49147b(0x22a)]({'id':_0x755939[_0x49147b(0x21e)]});const _0x36b122=await _0x653039[_0x49147b(0x1de)](_0x3d9a7b,_0x755939[_0x49147b(0x21e)]);_0x373643[_0x49147b(0x1da)+'e'](_0x104a0a[_0x49147b(0x1b9)]+'\x0a'+_0x104a0a[_0x49147b(0x197)]+_0x49147b(0x231)+_0x104a0a[_0x49147b(0x241)]+_0x49147b(0x20c)+_0x36b122[_0x49147b(0x1e0)]+(_0x49147b(0x19f)+_0x49147b(0x1a1)+_0x49147b(0x200)),_0x22aac0,{'mentions':_0x36b122[_0x49147b(0x229)]});}else{if(_0x653039[_0x49147b(0x1ad)](_0x755939[_0x49147b(0x174)+'T'],_0x653039[_0x49147b(0x223)])){_0x12ecc9[_0x49147b(0x1b6)]=_0x12ecc9[_0x49147b(0x1b6)][_0x49147b(0x1ce)](_0x9c4b60=>_0x9c4b60['id']!=_0x755939[_0x49147b(0x21e)]);const _0x1cef1c=await _0x653039[_0x49147b(0x242)](_0x3d9a7b,_0x755939[_0x49147b(0x21e)]);_0x373643[_0x49147b(0x1da)+'e'](_0x104a0a[_0x49147b(0x1b9)]+'\x0a'+_0x104a0a[_0x49147b(0x197)]+_0x49147b(0x231)+_0x104a0a[_0x49147b(0x241)]+_0x49147b(0x20c)+_0x1cef1c[_0x49147b(0x1e0)]+(_0x49147b(0x226)+_0x49147b(0x22e)+_0x49147b(0x190)+_0x49147b(0x219)),_0x22aac0,{'mentions':_0x1cef1c[_0x49147b(0x229)]});}}break;}case _0x653039[_0x49147b(0x1ea)]:{const _0x5ba918=_0x653039[_0x49147b(0x23f)](_0x26f634);_0x12ecc9[_0x49147b(0x178)]=_0x4fda58[_0x49147b(0x1e1)+_0x49147b(0x258)][_0x49147b(0x1d7)+'n']||'ðŸ‘',_0x373643[_0x49147b(0x1da)+'e'](_0x5ba918[_0x49147b(0x1b9)]+'\x0a'+_0x5ba918[_0x49147b(0x197)]+_0x49147b(0x26a)+_0x5ba918[_0x49147b(0x241)]+(_0x49147b(0x1a3)+_0x49147b(0x1e4))+_0x12ecc9[_0x49147b(0x178)]+'\x0a',_0x22aac0);break;}case _0x653039[_0x49147b(0x1e7)]:{const _0x38fe9f=_0x653039[_0x49147b(0x1c7)](_0x26f634);if(_0x653039[_0x49147b(0x19b)](_0x755939[_0x49147b(0x227)],_0x653039[_0x49147b(0x24a)])){const _0x4599be=await _0x653039[_0x49147b(0x1de)](_0x3d9a7b,_0x755939[_0x49147b(0x1dc)]);_0x373643[_0x49147b(0x1da)+'e'](_0x38fe9f[_0x49147b(0x1b9)]+'\x0a'+_0x38fe9f[_0x49147b(0x197)]+_0x49147b(0x1bf)+_0x38fe9f[_0x49147b(0x241)]+_0x49147b(0x20c)+_0x4599be[_0x49147b(0x1e0)]+_0x49147b(0x183)+(_0x755939[_0x49147b(0x170)]?_0x653039[_0x49147b(0x187)]:'')+(_0x49147b(0x1d4)+_0x49147b(0x21d)),_0x22aac0,{'mentions':_0x4599be[_0x49147b(0x229)]});}else{if(_0x653039[_0x49147b(0x21c)](_0x755939[_0x49147b(0x227)],_0x653039[_0x49147b(0x1f3)])){const _0x146877=_0x755939[_0x49147b(0x192)+_0x49147b(0x19c)],_0x2b94a4=Math[_0x49147b(0x1d5)](_0x653039[_0x49147b(0x17c)](_0x146877,-0x11fc+0x1*-0x3a5+0x23b1)),_0x380d8a=Math[_0x49147b(0x1d5)](_0x653039[_0x49147b(0x17c)](_0x653039[_0x49147b(0x1f7)](_0x146877,_0x653039[_0x49147b(0x1d0)](_0x2b94a4,0x2357+-0x12df+0x4d*-0x8)),0x59*-0x63+-0x111f+-0x3*-0x1142)),_0x1f39d6=_0x653039[_0x49147b(0x1f7)](_0x653039[_0x49147b(0x268)](_0x146877,_0x653039[_0x49147b(0x1fa)](_0x2b94a4,-0x26b1+0x1*-0xb+-0x34cc*-0x1)),_0x653039[_0x49147b(0x1e8)](_0x380d8a,-0x12c4+0x6ea+0xc16)),_0x256218=_0x2b94a4+'h\x20'+_0x380d8a+'m\x20'+_0x1f39d6+'s';_0x373643[_0x49147b(0x1da)+'e'](_0x38fe9f[_0x49147b(0x1b9)]+'\x0a'+_0x38fe9f[_0x49147b(0x197)]+_0x49147b(0x1bf)+_0x38fe9f[_0x49147b(0x241)]+(_0x49147b(0x186)+_0x49147b(0x25c)+_0x49147b(0x19d))+_0x256218+'\x0a',_0x22aac0);}else{if(_0x755939[_0x49147b(0x22f)+'er']){const _0x3a828c=await _0x653039[_0x49147b(0x18e)](_0x3d9a7b,_0x755939[_0x49147b(0x22f)+'er']);_0x373643[_0x49147b(0x1da)+'e'](_0x38fe9f[_0x49147b(0x1b9)]+'\x0a'+_0x38fe9f[_0x49147b(0x197)]+_0x49147b(0x1bf)+_0x38fe9f[_0x49147b(0x241)]+_0x49147b(0x194)+_0x3a828c[_0x49147b(0x1e0)]+(_0x49147b(0x19a)+_0x49147b(0x1e6)),_0x22aac0,{'mentions':_0x3a828c[_0x49147b(0x229)]});}}}break;}case _0x653039[_0x49147b(0x1b5)]:{const _0x343067=_0x653039[_0x49147b(0x238)](_0x26f634);_0x12ecc9[_0x49147b(0x201)+'r']=_0x4fda58[_0x49147b(0x1e1)+_0x49147b(0x258)][_0x49147b(0x203)+'or']||'ðŸŒ¤',_0x373643[_0x49147b(0x1da)+'e'](_0x343067[_0x49147b(0x1b9)]+'\x0a'+_0x343067[_0x49147b(0x197)]+_0x49147b(0x1a8)+_0x343067[_0x49147b(0x241)]+(_0x49147b(0x1b3)+':\x20')+_0x4fda58[_0x49147b(0x1e1)+_0x49147b(0x232)][_0x49147b(0x182)](_0x653039[_0x49147b(0x23b)],_0x653039[_0x49147b(0x1e2)])+'\x0a',_0x22aac0);break;}case _0x653039[_0x49147b(0x1fd)]:{const _0x57400e=_0x653039[_0x49147b(0x243)](_0x26f634);_0x12ecc9[_0x49147b(0x180)][_0x755939[_0x49147b(0x204)+_0x49147b(0x1ec)]]=_0x755939[_0x49147b(0x20e)];const _0x3bc156=await _0x653039[_0x49147b(0x242)](_0x3d9a7b,_0x755939[_0x49147b(0x204)+_0x49147b(0x1ec)]);_0x373643[_0x49147b(0x1da)+'e'](_0x57400e[_0x49147b(0x1b9)]+'\x0a'+_0x57400e[_0x49147b(0x197)]+(_0x49147b(0x1b7)+_0x49147b(0x1aa))+_0x57400e[_0x49147b(0x241)]+_0x49147b(0x20c)+_0x3bc156[_0x49147b(0x1e0)]+(_0x49147b(0x1c1)+_0x49147b(0x215))+(_0x653039[_0x49147b(0x1ad)](_0x755939[_0x49147b(0x20e)][_0x49147b(0x1cd)],0x1bec+-0x38d+-0x185f*0x1)?_0x653039[_0x49147b(0x202)]:_0x755939[_0x49147b(0x20e)])+'\x0a',_0x22aac0,{'mentions':_0x3bc156[_0x49147b(0x229)]});break;}case _0x653039[_0x49147b(0x25b)]:{const _0x50ca1a=_0x653039[_0x49147b(0x1ca)](_0x26f634);_0x12ecc9[_0x49147b(0x205)]=_0x4fda58[_0x49147b(0x1e1)+_0x49147b(0x258)][_0x49147b(0x208)]||_0x653039[_0x49147b(0x247)],_0x373643[_0x49147b(0x1da)+'e'](_0x50ca1a[_0x49147b(0x1b9)]+'\x0a'+_0x50ca1a[_0x49147b(0x197)]+_0x49147b(0x1be)+_0x50ca1a[_0x49147b(0x241)]+(_0x49147b(0x22c)+_0x49147b(0x215))+_0x12ecc9[_0x49147b(0x205)]+'\x0a',_0x22aac0);break;}}await _0x653039[_0x49147b(0x17b)](_0x59e792,_0x22aac0,{'threadInfo':_0x12ecc9});}catch(_0x7143a7){console[_0x49147b(0x26c)](_0x7143a7);};});function _0x3e59(_0x51ae12,_0x4fcbfc){const _0x5a8543=_0x2968();return _0x3e59=function(_0x2c0b7b,_0x559f4a){_0x2c0b7b=_0x2c0b7b-(0x84e+-0xdb*0x1c+0x1113);let _0x23b499=_0x5a8543[_0x2c0b7b];return _0x23b499;},_0x3e59(_0x51ae12,_0x4fcbfc);}function _0x2968(){const _0x895be9=['JIgxs','adminIDs','\x20|\x20ð—¡ð—¶ð—°ð—¸ð—»ð—®ð—º','Theme','top','ðŸ¥·\x20\x20ð—¦ð—”ð— ð—¨ð—¥ð—”ð—œ','XDsCI','â”â”â”â”â”â”ðŸŒŒ','RKGOj','\x20|\x20ð—¡ð—®ð—ºð—²\x0a','\x20|\x20ð—–ð—®ð—¹ð—¹\x0a','YAgkG','\x0aâž¡ï¸\x20à¦¨à¦¤à§à¦¨\x20à¦¨à¦¾','â”â”â”â”â”â”ðŸŒˆ','_ended','log:thread','âœ¨\x20\x20ð—–ð—˜ð—Ÿð—˜ð—•ð—¥ð—”','FbXYj','cqhXe','ImZKi','â”â”â”â”â”â”ðŸŸ©','EEHri','ðŸ’ \x20\x20ð——ð—œð—”ð— ð—¢ð—¡ð——','ðŸ’€\x20\x20ð—§ð—¢ð—«ð—œð—–','length','filter','Update\x20tea','WDxph','random','ðŸŒŠ\x20\x20ð—¨ð—£ð——ð—”ð—§ð—˜','âš™ï¸\x20\x20ð—–ð—¬ð—•ð—˜ð—¥\x20ð—¨','\x20à¦•à¦²\x20à¦¶à§à¦°à§\x20à¦•','floor','yqpBp','thread_ico','191347GOBjGd','ame','sendMessag','QGrow','caller_id','ohKmI','BTvAy','bQUnG','text','logMessage','AlYNv','cuNIY','on:\x20','579tfIQZk','The\x20Callà¥¤\x0a','KGmlv','nZbOD','2744126nVFblF','vAoQQ','QoyAR','t_id','/themes.js','-name','-icon','BgrZZ','OxbKg','Color','CIuLD','run','âš”ï¸â”â”â”â”â”â”â”â”â”','JqYSf','sjUNy','â”â”â”â”â”â”ðŸ’€','â”â”â”â”â”â”ðŸ¤–','qDOEA','â”â”â”â”â”â”ðŸ’™','fVEoq','SgXPP','ðŸ‰â”â”â”â”â”â”â”â”â”','3035502cTZENX','à§‡à¦›à§‡à¥¤\x0a','threadColo','bCyND','thread_col','participan','threadName','â˜ ï¸\x20\x20ð—¦ð—žð—¨ð—Ÿð—Ÿ','â”â”â”â”â”â”â˜£ï¸','name','ickname','ChIww','ðŸŒ¹â”â”â”â”â”â”â”â”â”','\x0aðŸ‘¤\x20','âšœï¸\x20\x20ð—žð—œð—¡ð—š','nickname','â”â”â”â”â”â”ðŸŒ¸','â”â”â”â”â”â”â„ï¸','keys','ðŸ’¡â”â”â”â”â”â”â”â”â”','18716nJbhuM','nLoGq','à¦®:\x20','exports','stringify','à¦­à¦¿à¦¡à¦¿à¦“','à¦›à§‡à¥¤\x0a','-admins','â”â”â”â”â”â”ðŸ‰','wxRxy','à¦°à§‡à¦›à§‡à¦¨à¥¤\x0a','TARGET_ID','DRnEV','threadInfo','BUSVB','ðŸ§Š\x20\x20ð—œð—–ð—˜','RpzKA','ðŸ’–\x20\x20ð—¨ð—£ð——ð—”ð—§ð—˜','ðŸ¥·â”â”â”â”â”â”â”â”â”','\x0aâŒ\x20à¦¤à¦¾à¦°\x20Adm','event','â˜£ï¸â”â”â”â”â”â”â”â”â”','mentions','push','bClvm','\x0aðŸ†•\x20à¦¨à¦¤à§à¦¨\x20à¦¨à¦¾','ðŸ’€â”â”â”â”â”â”â”â”â”','in\x20à¦°à§‹à¦²\x20à¦®à§à¦›','joining_us','No\x20name','\x20|\x20ð—”ð—±ð—ºð—¶ð—»\x0a','Body','â”â”â”â”â”â”ðŸ¥·','fnxFl','â”â”â”â”â”â”ðŸŽ†','bSRLE','ðŸ”¥â”â”â”â”â”â”â”â”â”','UjWKa','ðŸ”¥\x20\x20ð——ð—¥ð—”ð—šð—¢ð—¡','IFyLA','lGmMY','â”â”â”â”â”â”ðŸ’¡','parse','oCDru','YdNQk','7176995IfZmZV','bottom','Qdqgm','GVrHG','dizlU','ðŸ¤–â”â”â”â”â”â”â”â”â”','ðŸš€â”â”â”â”â”â”â”â”â”','UdzsA','-color','hyLHs','FTqYP','â”â”â”â”â”â”ðŸŒ¹','ðŸ’Žâ”â”â”â”â”â”â”â”â”','vPyOU','uskPg','readFileSy','âœ¨\x20\x20ð—¨ð—£ð——ð—”ð—§ð—˜','GQejg','existsSync','ðŸŒˆâ”â”â”â”â”â”â”â”â”','â”â”â”â”â”â”ðŸ‘‘','âš”ï¸\x20\x20ð—¡ð—œð—¡ð—ð—”','\x20themes','ðŸŸ©â”â”â”â”â”â”â”â”â”','Data','ðŸ’\x20\x20ð—¥ð—¢ð—¦ð—˜','jFBjL','XBWNl','à¦¹à§Ÿà§‡à¦›à§‡à¥¤\x0aâ³\x20à¦¸','â”â”â”â”â”â”ðŸ”¥','â„ï¸â”â”â”â”â”â”â”â”â”','BakLm','ð——ð—”ð—§ð—˜','XwjPS','ð—£ð——ð—”ð—§ð—˜','ðŸŒ¸â”â”â”â”â”â”â”â”â”','Tamim\x20Khan','writeFileS','ðŸŒ \x20\x20ð—¦ð—£ð—”ð—–ð—˜','VaihB','UHDou','â”â”â”â”â”â”ðŸš€','\x20|\x20ð—œð—°ð—¼ð—»\x0a','add_admin','log','VMMwm','VUqyV','3368RVqTut','video','ðŸŒŒ\x20\x20ð—¡ð—˜ð—¢ð—¡\x20ð—¨ð—£','ðŸŒŒâ”â”â”â”â”â”â”â”â”','log:user-n','ADMIN_EVEN','remove_adm','h\x2020+\x20rand','Original\x20N','threadIcon','âœ¨\x20@','â”â”â”â”â”â”âš”ï¸','NwIRI','kBbVm','ync','cOPQu','TCkxv','nicknames','sjTCO','replace','\x0aâ–¶ï¸\x20','oxNNz','fgAXe','\x0aðŸ“´\x20à¦•à¦²\x20à¦¶à§‡à¦·\x20','odzqx','dsKVp','ðŸª\x20\x20ð—šð—”ð—Ÿð—”ð—«ð—¬','11417xSmnBm','om\x20stylish','â”â”â”â”â”â”ðŸ’Ž','_started','MvoSm','ðŸ‘‘â”â”â”â”â”â”â”â”â”','à§‡\x20à¦«à§‡à¦²à¦¾\x20à¦¹à§Ÿà§‡','baBpo','call_durat','ðŸ”°\x20\x20ð—¨ð—£ð——ð—”ð—§ð—˜','\x0aâœ¨\x20','ð—§ð—˜','âš¡\x20\x20ð—¨ð—£ð——ð—”ð—§ð—˜','title','YRjMG','âš¡â”â”â”â”â”â”â”â”â”','\x20Wlc\x20Join\x20','SYUgP','ion','à¦®à§Ÿà¦•à¦¾à¦²:\x20','ðŸ’™â”â”â”â”â”â”â”â”â”','\x0aâœ…\x20à¦¤à¦¾à¦•à§‡\x20Ad','getNameUse','min\x20à¦•à¦°à¦¾\x20à¦¹à§Ÿ','group_call','\x0aðŸ†•\x20à¦¨à¦¤à§à¦¨\x20Ic','ðŸŽ†â”â”â”â”â”â”â”â”â”','KJSIz','gsKvs','5.0.0','\x20|\x20ð—–ð—¼ð—¹ð—¼ð—¿\x0a','adminUpdat','ð—²\x0a','12603681LlLfBH','config','MIFLF','m\x20info\x20wit','â”â”â”â”â”â”âš¡','PraLI','pLSSc','ðŸ’»\x20\x20ð— ð—”ð—§ð—¥ð—œð—«','\x0aðŸŽ¨\x20à¦¨à¦¤à§à¦¨\x20à¦°à¦™','-call'];_0x2968=function(){return _0x895be9;};return _0x2968();}
+module.exports.config = {
+    name: "adminUpdate",
+    eventType: ["log:thread-admins","log:thread-name","log:user-nickname","log:thread-icon","log:thread-call","log:thread-color"],
+    version: "5.0.1",
+    credits: "Tamim Khan",
+    description: "Update team info with 20+ random stylish themes",
+    envConfig: {
+        sendNoti: true,
+    }
+};
+
+module.exports.run = async function ({ event, api, Threads, Users }) {
+    const fs = require("fs");
+    const themePath = __dirname + "/themes.json";
+
+    // =============================
+    // 🎨 Default + Premium Themes Setup
+    // =============================
+    if (!fs.existsSync(themePath)) {
+        fs.writeFileSync(themePath, JSON.stringify({
+            rainbow: { top: "🌈━━━━━━━━━━━━━━━🌈", title: "🔰  𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "🌈━━━━━━━━━━━━━━━🌈", icon: "🌈" },
+            red:     { top: "🔥━━━━━━━━━━━━━━━🔥", title: "⚡  𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "🔥━━━━━━━━━━━━━━━🔥", icon: "🔥" },
+            blue:    { top: "💙━━━━━━━━━━━━━━━💙", title: "🌊  𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "💙━━━━━━━━━━━━━━━💙", icon: "💙" },
+            pink:    { top: "🌸━━━━━━━━━━━━━━━🌸", title: "💖  𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "🌸━━━━━━━━━━━━━━━🌸", icon: "🌸" },
+            gold:    { top: "⚡━━━━━━━━━━━━━━━⚡", title: "✨  𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "⚡━━━━━━━━━━━━━━━⚡", icon: "⚡" },
+            neon:    { top: "💡━━━━━━━━━━━━━━━💡", title: "🌌  𝗡𝗘𝗢𝗡 𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "💡━━━━━━━━━━━━━━━💡", icon: "💡" },
+            cyber:   { top: "🤖━━━━━━━━━━━━━━━🤖", title: "⚙️  𝗖𝗬𝗕𝗘𝗥 𝗨𝗣𝗗𝗔𝗧𝗘", bottom: "🤖━━━━━━━━━━━━━━━🤖", icon: "🤖" },
+            diamond: { top: "💎━━━━━━━━━━━━━━━💎", title: "💠  𝗗𝗜𝗔𝗠𝗢𝗡𝗗", bottom: "💎━━━━━━━━━━━━━━━💎", icon: "💎" },
+            fireworks: { top: "🎆━━━━━━━━━━━━━━━🎆", title: "✨  𝗖𝗘𝗟𝗘𝗕𝗥𝗔𝗧𝗘", bottom: "🎆━━━━━━━━━━━━━━━🎆", icon: "🎆" },
+            galaxy:  { top: "🌌━━━━━━━━━━━━━━━🌌", title: "🪐  𝗚𝗔𝗟𝗔𝗫𝗬", bottom: "🌌━━━━━━━━━━━━━━━🌌", icon: "🌌" },
+            dragon:  { top: "🐉━━━━━━━━━━━━━━━🐉", title: "🔥  𝗗𝗥𝗔𝗚𝗢𝗡", bottom: "🐉━━━━━━━━━━━━━━━🐉", icon: "🐉" },
+            skull:   { top: "💀━━━━━━━━━━━━━━━💀", title: "☠️  𝗦𝗞𝗨𝗟𝗟", bottom: "💀━━━━━━━━━━━━━━━💀", icon: "💀" },
+            samurai: { top: "⚔️━━━━━━━━━━━━━━━⚔️", title: "🥷  𝗦𝗔𝗠𝗨𝗥𝗔𝗜", bottom: "⚔️━━━━━━━━━━━━━━━⚔️", icon: "⚔️" },
+            toxic:   { top: "☣️━━━━━━━━━━━━━━━☣️", title: "💀  𝗧𝗢𝗫𝗜𝗖", bottom: "☣️━━━━━━━━━━━━━━━☣️", icon: "☣️" },
+            matrix:  { top: "🟩━━━━━━━━━━━━━━━🟩", title: "💻  𝗠𝗔𝗧𝗥𝗜𝗫", bottom: "🟩━━━━━━━━━━━━━━━🟩", icon: "🟩" },
+            space:   { top: "🚀━━━━━━━━━━━━━━━🚀", title: "🌠  𝗦𝗣𝗔𝗖𝗘", bottom: "🚀━━━━━━━━━━━━━━━🚀", icon: "🚀" },
+            ice:     { top: "❄️━━━━━━━━━━━━━━━❄️", title: "🧊  𝗜𝗖𝗘", bottom: "❄️━━━━━━━━━━━━━━━❄️", icon: "❄️" },
+            rose:    { top: "🌹━━━━━━━━━━━━━━━🌹", title: "💐  𝗥𝗢𝗦𝗘", bottom: "🌹━━━━━━━━━━━━━━━🌹", icon: "🌹" },
+            king:    { top: "👑━━━━━━━━━━━━━━━👑", title: "⚜️  𝗞𝗜𝗡𝗚", bottom: "👑━━━━━━━━━━━━━━━👑", icon: "👑" },
+            ninja:   { top: "🥷━━━━━━━━━━━━━━━🥷", title: "⚔️  𝗡𝗜𝗡𝗝𝗔", bottom: "🥷━━━━━━━━━━━━━━━🥷", icon: "🥷" }
+        }, null, 2));
+    }
+
+    let themes = JSON.parse(fs.readFileSync(themePath));
+
+    // =============================
+    // 🎯 Helper: Random Theme
+    // =============================
+    function getRandomTheme() {
+        const keys = Object.keys(themes);
+        return themes[keys[Math.floor(Math.random() * keys.length)]];
+    }
+
+    // =============================
+    // 🎯 Helper: Mention Highlight
+    // =============================
+    async function mentionUser(id) {
+        const name = await Users.getNameUser(id);
+        return {
+            text: `✨ @${name} ✨`,
+            mentions: [{ tag: `@${name}`, id }]
+        };
+    }
+
+    const { threadID, logMessageType, logMessageData } = event;
+
+    // ✅ Thread Info Load & Default Setup
+    let threadData = await Threads.getData(threadID);
+    if (!threadData) threadData = {};
+    if (!threadData.threadInfo) threadData.threadInfo = {};
+
+    let dataThread = threadData.threadInfo;
+    dataThread.adminIDs = dataThread.adminIDs || [];
+    dataThread.nicknames = dataThread.nicknames || {};
+    dataThread.threadName = dataThread.threadName || "";
+    dataThread.threadIcon = dataThread.threadIcon || "";
+    dataThread.threadColor = dataThread.threadColor || "";
+
+    // =============================
+    // 🎯 Log Event Handler
+    // =============================
+    try {
+        switch (logMessageType) {
+            case "log:thread-admins": {
+                const t = getRandomTheme();
+                if (logMessageData.ADMIN_EVENT == "add_admin") {
+                    dataThread.adminIDs.push({ id: logMessageData.TARGET_ID });
+                    const m = await mentionUser(logMessageData.TARGET_ID);
+                    api.sendMessage(
+`${t.top}
+${t.title} | 𝗔𝗱𝗺𝗶𝗻
+${t.bottom}
+👤 ${m.text}
+✅ তাকে Admin করা হয়েছে।
+`, threadID, { mentions: m.mentions });
+                }
+                else if (logMessageData.ADMIN_EVENT == "remove_admin") {
+                    dataThread.adminIDs = dataThread.adminIDs.filter(item => item.id != logMessageData.TARGET_ID);
+                    const m = await mentionUser(logMessageData.TARGET_ID);
+                    api.sendMessage(
+`${t.top}
+${t.title} | 𝗔𝗱𝗺𝗶𝗻
+${t.bottom}
+👤 ${m.text}
+❌ তার Admin রোল মুছে ফেলা হয়েছে।
+`, threadID, { mentions: m.mentions });
+                }
+                break;
+            }
+
+            case "log:thread-icon": {
+                const t = getRandomTheme();
+                dataThread.threadIcon = event.logMessageData.thread_icon || "👍";
+                api.sendMessage(
+`${t.top}
+${t.title} | 𝗜𝗰𝗼𝗻
+${t.bottom}
+🆕 নতুন Icon: ${dataThread.threadIcon}
+`, threadID);
+                break;
+            }
+
+            case "log:thread-call": {
+                const t = getRandomTheme();
+                if (logMessageData.event === "group_call_started") {
+                    const m = await mentionUser(logMessageData.caller_id);
+                    api.sendMessage(
+`${t.top}
+${t.title} | 𝗖𝗮𝗹𝗹
+${t.bottom}
+👤 ${m.text}
+▶️ ${(logMessageData.video) ? 'ভিডিও' : ''} কল শুরু করেছেন।
+`, threadID, { mentions: m.mentions });
+                } else if (logMessageData.event === "group_call_ended") {
+                    const callDuration = logMessageData.call_duration;
+                    const hours = Math.floor(callDuration / 3600);
+                    const minutes = Math.floor((callDuration - (hours * 3600)) / 60);
+                    const seconds = callDuration - (hours * 3600) - (minutes * 60);
+                    const timeFormat = `${hours}h ${minutes}m ${seconds}s`;
+                    api.sendMessage(
+`${t.top}
+${t.title} | 𝗖𝗮𝗹𝗹
+${t.bottom}
+📴 কল শেষ হয়েছে।
+⏳ সময়কাল: ${timeFormat}
+`, threadID);
+                } else if (logMessageData.joining_user) {
+                    const m = await mentionUser(logMessageData.joining_user);
+                    api.sendMessage(
+`${t.top}
+${t.title} | 𝗖𝗮𝗹𝗹
+${t.bottom}
+✨ ${m.text} Wlc Join The Call।
+`, threadID, { mentions: m.mentions });
+                }
+                break;
+            }
+
+            case "log:thread-color": {
+                const t = getRandomTheme();
+                dataThread.threadColor = event.logMessageData.thread_color || "🌤";
+                api.sendMessage(
+`${t.top}
+${t.title} | 𝗖𝗼𝗹𝗼𝗿
+${t.bottom}
+🎨 নতুন রঙ: ${event.logMessageBody.replace("Theme", "Color")}
+`, threadID);
+                break;
+            }
+
+            case "log:user-nickname": {
+                const t = getRandomTheme();
+                dataThread.nicknames[logMessageData.participant_id] = logMessageData.nickname;
+                const m = await mentionUser(logMessageData.participant_id);
+                api.sendMessage(
+`${t.top}
+${t.title} | 𝗡𝗶𝗰𝗸𝗻𝗮𝗺𝗲
+${t.bottom}
+👤 ${m.text}
+➡️ নতুন নাম: ${(logMessageData.nickname.length == 0) ? "Original Name" : logMessageData.nickname}
+`, threadID, { mentions: m.mentions });
+                break;
+            }
+
+            case "log:thread-name": {
+                const t = getRandomTheme();
+                dataThread.threadName = event.logMessageData.name || "No name";
+                api.sendMessage(
+`${t.top}
+${t.title} | 𝗡𝗮𝗺𝗲
+${t.bottom}
+🆕 নতুন নাম: ${dataThread.threadName}
+`, threadID);
+                break;
+            }
+        }
+
+        // ✅ Save Updated Data
+        await Threads.setData(threadID, { threadInfo: dataThread });
+    } catch (e) { console.log(e) };
+};
