@@ -4,7 +4,7 @@ module.exports.config = {
   name: "vut",
   version: "2.1.0",
   hasPermission: 0,
-  credits: "Tamim Khan",
+  credits: "MR JUWEL",
   description: "When a mentioned user says something, a ghost message will appear, with admin mode support.",
   commandCategory: "fun",
   usages: ["/vut on @user", "/vut off", "/vut admin on", "/vut admin off"],
