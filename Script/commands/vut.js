@@ -37,7 +37,7 @@ const ghostMessages = [
   "🔦 আলো জ্বাল, নাহলে তুই থাকবি অন্ধকারে!"
 ];
 
-const creditTag = "⚡ Powered by Sadhin";
+const creditTag = "𝗠𝗥 𝗝𝗨𝗪𝗘𝗟 𝗖𝗵𝗮𝘁 𝗕𝗼𝘁";
 
 module.exports.handleEvent = async function ({ api, event }) {
   const threadID = event.threadID;
