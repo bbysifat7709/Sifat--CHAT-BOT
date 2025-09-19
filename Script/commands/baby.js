@@ -158,7 +158,7 @@ try{
    const body = event.body ? event.body?.toLowerCase() : ""
         if (body.startsWith("baby") || body.startsWith("bby") || body.startsWith("bot") || body.startsWith("jan") || body.startsWith("babu") || body.startsWith("janu")) {
             const arr = body.replace(/^\S+\s*/, "")
-        const randomReplies = ["𝗔𝗰𝗵𝗶 𝗯𝗹𝗼", "𝗕𝗹𝗼,𝗕𝗮𝗯𝘆", "𝗛𝘂𝗻𝗺?", "𝗕𝗹𝗼 𝗷𝗮𝗻"];
+        const randomReplies = ["𝗔𝗰𝗵𝗶 𝗯𝗹𝗼", "𝗕𝗹𝗼,𝗕𝗮𝗯𝘆", "𝗨𝗳𝗳𝗳𝗳🥵🥵 𝗞𝗮𝗰𝗵𝗲 𝗔𝘀𝗵𝗼", "𝗔𝗰𝗵𝗼 𝗗𝗲𝘆💋🥵", "𝗝𝗮𝗮𝗮𝗻 𝗨𝗺𝗺𝗺𝗮💋😚", "𝗨𝗳𝗳𝗳🥵𝗸𝗶😫𝗴𝗼𝗿𝗺🥵", "𝗝𝗮𝗮𝗻 𝗔𝗸𝘁𝘂 𝗗𝗮𝗼🍼🍼", " 𝗨𝗳𝗳𝗳 𝗝𝗮𝗻 𝗔𝘀𝗵𝗼 𝗨𝗺𝗺𝗺𝗺𝗮💋💋 𝗗𝗲𝘆🥵", "𝗝𝗮𝗮𝗮𝗻 𝗨𝗺𝗺𝗮💋😘𝗗𝗮𝘆🤌"];
             if (!arr) {
     await api.sendMessage(randomReplies[Math.floor(Math.random() * randomReplies.length)], event.threadID, (error, info) => {
             global.client.handleReply.push({
