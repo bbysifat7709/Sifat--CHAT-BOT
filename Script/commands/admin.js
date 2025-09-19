@@ -1,4 +1,3 @@
-const axios = require("axios");
 const request = require("request");
 const fs = require("fs-extra");
 const moment = require("moment-timezone");
@@ -20,11 +19,15 @@ module.exports.run = async function({ api, event }) {
     var callback = () => api.sendMessage({
         body: `
 ┣━━━━━━━━━━━━━━━┫
-┃  🔰🌟 𝗔𝗗𝗠𝗜𝗡🌟🔰      
+┃  🔰🌟 𝗔𝗗𝗠𝗜𝗡🌟🔰       
 ┣━━━━━━━━━━━━━━━┫
-┃ 👤 𝐍𝐚𝐦𝐞        :  𝐉𝐔𝐖𝐄𝐋
+┃👤 𝐍𝐚𝐦𝐞       :  𝐉𝐔𝐖𝐄𝐋    
 ┣━━━━━━━━━━━━━━━┫
-┃ 🚹 𝐆𝐞𝐧𝐝𝐞𝐫     :  𝐌𝐀𝐋𝐄
+┃ 🚹 𝐆𝐞𝐧𝐝𝐞𝐫     :  𝐌𝐀𝐋𝐄    
+┣━━━━━━━━━━━━━━━┫
+┃ 😈𝐀𝐓𝐓𝐈𝐓𝐔𝐃𝐄 : 𝐊𝐈𝐍𝐆   
+┣━━━━━━━━━━━━━━━┫
+┃  🎮𝐅𝐑𝐄𝐄 𝐅𝐈𝐑𝐄: 𝐋𝐎𝐕𝐄𝐑
 ┣━━━━━━━━━━━━━━━┫
 ┃💰𝐖𝐨𝐫𝐤 :𝐂𝐎𝐍𝐓𝐑𝐀𝐂𝐓𝐈𝐎𝐍
 ┣━━━━━━━━━━━━━━━┫
@@ -52,7 +55,9 @@ module.exports.run = async function({ api, event }) {
         attachment: fs.createReadStream(__dirname + "/cache/1.png")
     }, event.threadID, () => fs.unlinkSync(__dirname + "/cache/1.png"));
   
-    return request(encodeURI(`https://graph.facebook.com/100000478146113/picture?height=720&width=720&access_token=6628568379%7Cc1e620fa708a1d5696fb991c1bde5662`))
+    const imageURL = "https://i.imgur.com/P7YaVy2.jpeg";
+
+    return request(encodeURI(imageURL))
         .pipe(fs.createWriteStream(__dirname + '/cache/1.png'))
         .on('close', () => callback());
 };
