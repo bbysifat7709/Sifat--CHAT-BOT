@@ -1,11 +1,11 @@
 module.exports.config = {
-  name: "boy pp",
+  name: "boy",
   version: "1.0.0",
   hasPermssion: 0,
   credits: "Islamick Chat",
   description: "Random Islamick boy",
   commandCategory: "Random-IMG",
-  usages: "boy pp",
+  usages: "boy",
   cooldowns: 2,
   dependencies: {
     "request":"",
