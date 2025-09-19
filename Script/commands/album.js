@@ -1,1 +1,205 @@
-function _0x14aa(_0x4a0853,_0x120a84){const _0x2f2983=_0x5ada();return _0x14aa=function(_0xb91309,_0xf8f759){_0xb91309=_0xb91309-(-0x179b*-0x1+0x2625+-0x3*0x1442);let _0x2d19e8=_0x2f2983[_0xb91309];return _0x2d19e8;},_0x14aa(_0x4a0853,_0x120a84);}function _0x5ada(){const _0x362ece=['request','com/shaonp','name','TQBCJ','i.json','AlkNZ','substring','Shaon\x20Ahme','oon.mp4','12715KtIDWr','https://ra','198002JPYjaA','MGRPR','RGJtQ','/cache/Sha','unlinkSync','config','nIWkl','on/main/ap','184JjGSig','eStream','deo','api','e\x20story\x20vi','𝙳𝙴𝙾:','\x20','htprr',']\x0a𝚃𝙾𝚃𝙰𝙻\x20𝚅𝙸','kvMpK','random','then','qqZsS','video','5293900xFLMSi','EWcXD','count','AIkxh','createRead','DZGrl','Stream','data','ercontent.','axios','url','𝐌𝐑｣','run','...🎬\x0a\x0a｢ 𝐉𝐔𝐖𝐄𝐋',':\x20[','random\x20lov','\x20\x0aAdded\x20by','floor','/video/ran','get','dom','threadID','𝐁𝐎𝐓\x20𝐌𝐈𝐗','4jtHRPA','885941FhBpdU','sendMessag','1380948TiHyjP','lQUYV','roject/Sha','exports','createWrit','11.9.7','close','3917394rxGKdE','lastIndexO','pipe','w.githubus','messageID','\x20\x','length','2018456jlsMsq','516vyTSEI'];_0x5ada=function(){return _0x362ece;};return _0x5ada();}const _0x2ecc1e=_0x14aa;(function(_0x4c8411,_0x5b376c){const _0x49fcfd=_0x14aa,_0x4f16e9=_0x4c8411();while(!![]){try{const _0x2d56d0=-parseInt(_0x49fcfd(0x12e))/(0x245c+0x1391+0x6*-0x952)+parseInt(_0x49fcfd(0x13e))/(0x134*-0x4+0x1*-0xbb9+0x25d*0x7)+-parseInt(_0x49fcfd(0x130))/(-0x771*0x5+0x1e*-0x45+0x2d4e)*(-parseInt(_0x49fcfd(0x12d))/(0x595*0x1+0x2662+-0x2bf3))+-parseInt(_0x49fcfd(0xfe))/(-0xa90+-0x7*0x47f+0x2a0e)*(parseInt(_0x49fcfd(0x13f))/(0x1177+-0xd4d+-0x424))+parseInt(_0x49fcfd(0x100))/(0x33+0xee1+-0xf0d)*(-parseInt(_0x49fcfd(0x108))/(-0x16*-0x98+-0xfb*0x1f+0x115d*0x1))+parseInt(_0x49fcfd(0x137))/(-0x1b15+-0x23*0x4f+0x25eb)+parseInt(_0x49fcfd(0x116))/(-0x9e*0x29+-0x1*0x1d3d+0x9d*0x59);if(_0x2d56d0===_0x5b376c)break;else _0x4f16e9['push'](_0x4f16e9['shift']());}catch(_0x56343f){_0x4f16e9['push'](_0x4f16e9['shift']());}}}(_0x5ada,0xcf340+0x4*-0x7dbf+-0x9ffd),module[_0x2ecc1e(0x133)][_0x2ecc1e(0x105)]={'name':_0x2ecc1e(0x112),'version':_0x2ecc1e(0x135),'hasPermission':0x0,'credits':_0x2ecc1e(0xfc)+'d','description':_0x2ecc1e(0x125)+_0x2ecc1e(0x10c)+_0x2ecc1e(0x10a),'commandCategory':_0x2ecc1e(0x115),'usages':_0x2ecc1e(0x112),'cooldowns':0x1e},module[_0x2ecc1e(0x133)][_0x2ecc1e(0x122)]=async function({api:_0x470481,event:_0x5e3610}){const _0x3b9383=_0x2ecc1e,_0x4b9af3={'kvMpK':function(_0x52eb86,_0x442018){return _0x52eb86+_0x442018;},'nIWkl':function(_0x24cbf0,_0x378fa0){return _0x24cbf0+_0x378fa0;},'EWcXD':function(_0x8b4c2,_0x2878c9){return _0x8b4c2(_0x2878c9);},'RGJtQ':function(_0x38061c,_0x487a3e){return _0x38061c+_0x487a3e;},'TQBCJ':_0x3b9383(0x136),'qqZsS':function(_0x4e0b5d,_0x194ddf){return _0x4e0b5d(_0x194ddf);},'htprr':_0x3b9383(0x11f),'AIkxh':_0x3b9383(0x140),'AlkNZ':function(_0x200d45,_0x1ae7b0){return _0x200d45(_0x1ae7b0);},'MGRPR':_0x3b9383(0xff)+_0x3b9383(0x13a)+_0x3b9383(0x11e)+_0x3b9383(0x141)+_0x3b9383(0x132)+_0x3b9383(0x107)+_0x3b9383(0x144),'lQUYV':function(_0x18a927,_0x488656){return _0x18a927*_0x488656;}},_0x5b18a7=_0x4b9af3[_0x3b9383(0x114)](require,_0x4b9af3[_0x3b9383(0x10f)]),_0x4d0726=_0x4b9af3[_0x3b9383(0x114)](require,_0x4b9af3[_0x3b9383(0x119)]),_0xde4c6d=_0x4b9af3[_0x3b9383(0xfa)](require,'fs'),_0x5733e9=await _0x5b18a7[_0x3b9383(0x129)](_0x4b9af3[_0x3b9383(0x101)]),_0x4f2f26=_0x5733e9[_0x3b9383(0x11d)][_0x3b9383(0x10b)];var _0x31a9e2=[_0x4f2f26+(_0x3b9383(0x128)+_0x3b9383(0x12a))],_0x3f4f43=_0x31a9e2[Math[_0x3b9383(0x127)](_0x4b9af3[_0x3b9383(0x131)](Math[_0x3b9383(0x112)](),_0x31a9e2[_0x3b9383(0x13d)]))];_0x5b18a7[_0x3b9383(0x129)](_0x3f4f43)[_0x3b9383(0x113)](_0x21f6f3=>{const _0x4c6d5e=_0x3b9383,_0x187965={'DZGrl':function(_0x15d6b1,_0x1d6457){const _0x4a9a8a=_0x14aa;return _0x4b9af3[_0x4a9a8a(0x111)](_0x15d6b1,_0x1d6457);}};let _0x4a14da=_0x21f6f3[_0x4c6d5e(0x11d)][_0x4c6d5e(0x120)][_0x4c6d5e(0xfb)](_0x4b9af3[_0x4c6d5e(0x106)](_0x21f6f3[_0x4c6d5e(0x11d)][_0x4c6d5e(0x120)][_0x4c6d5e(0x138)+'f']('.'),0x27*-0x47+-0x1349*-0x1+-0xc5*0xb)),_0x97279=_0x21f6f3[_0x4c6d5e(0x11d)][_0x4c6d5e(0x118)],_0x20a507=_0x21f6f3[_0x4c6d5e(0x11d)][_0x4c6d5e(0x142)],_0x261527=function(){const _0x3d6917=_0x4c6d5e;_0x470481[_0x3d6917(0x12f)+'e']({'body':_0x3d6917(0x10e)+_0x3d6917(0x12c)+_0x3d6917(0x126)+_0x3d6917(0x124)+_0x20a507+(_0x3d6917(0x110)+_0x3d6917(0x10d))+_0x97279+(_0x3d6917(0x123)+_0x3d6917(0x13c)+_0x3d6917(0x121)),'attachment':_0xde4c6d[_0x3d6917(0x11a)+_0x3d6917(0x11c)](_0x187965[_0x3d6917(0x11b)](__dirname,_0x3d6917(0x103)+_0x3d6917(0xfd)))},_0x5e3610[_0x3d6917(0x12b)],()=>_0xde4c6d[_0x3d6917(0x104)](__dirname+(_0x3d6917(0x103)+_0x3d6917(0xfd))),_0x5e3610[_0x3d6917(0x13b)]);};_0x4b9af3[_0x4c6d5e(0x117)](_0x4d0726,_0x21f6f3[_0x4c6d5e(0x11d)][_0x4c6d5e(0x120)])[_0x4c6d5e(0x139)](_0xde4c6d[_0x4c6d5e(0x134)+_0x4c6d5e(0x109)](_0x4b9af3[_0x4c6d5e(0x102)](__dirname,_0x4c6d5e(0x103)+_0x4c6d5e(0xfd))))['on'](_0x4b9af3[_0x4c6d5e(0x143)],_0x261527);});});
+const axios = require("axios");
+const path = require("path");
+const fs = require("fs");
+
+const BASE_API_URL = "https://album-api-1ez5.onrender.com";
+
+module.exports.config = {
+ name: "album",
+ version: "1.0.1",
+ hasPermssion: 0,
+ credits: "Ullash", //file credits dipto 
+ description: "Manage and view video/photo albums",
+ usePrefix: true,
+ prefix: true,
+ category: "Media",
+ commandCategory: "Media",
+ usages: "Empty to see list, or album [category] to get media.",
+ cooldowns: 5,
+};
+
+module.exports.run = async function ({ api, event, args }) {
+ const { threadID, messageID, senderID } = event;
+
+ const albumOptionsPage1 = [
+ "funny", "islamic", "sad", "anime", "cartoon",
+ "love", "horny", "couple", "flower", "marvel"
+ ];
+ const albumOptionsPage2 = [
+ "aesthetic", "sigma", "lyrics", "cat", "18plus",
+ "freefire", "football", "girl", "friends", "cricket"
+ ];
+
+ const toBold = (text) => text.replace(/[a-z]/g, (c) => String.fromCodePoint(0x1d41a + c.charCodeAt(0) - 97));
+ const toBoldNumber = (num) => String(num).replace(/[0-9]/g, (c) => String.fromCodePoint(0x1d7ec + parseInt(c)));
+
+ const formatOptions = (options, startIndex = 1) =>
+ options.map((opt, i) => `✨ | ${toBoldNumber(i + startIndex)}. ${toBold(opt)}`).join("\n");
+
+ if (args[0] === "2") {
+ const message2 =
+ "💫 𝗠𝗥 𝗝𝗨𝗪𝗘𝗟 𝗖𝗵𝗮𝘁 𝗕𝗼𝘅\n" +
+ "✺━━━━━━━◈◉◈━━━━━━━✺\n" +
+ formatOptions(albumOptionsPage2, 11) +
+ "\n✺━━━━━━━◈◉◈━━━━━━━✺\n🎯 | 𝐏𝐚𝐠𝐞 [𝟐/𝟐]\n✺━━━━━━━◈◉◈━━━━━━━✺";
+
+ await api.sendMessage(
+ { body: message2 },
+ threadID,
+ (error, info) => {
+ if (!error) {
+ global.client.handleReply.push({
+ name: this.config.name,
+ type: "reply",
+ messageID: info.messageID,
+ author: senderID,
+ link: albumOptionsPage2,
+ });
+ }
+ },
+ messageID
+ );
+ return;
+ }
+
+ if (!args[0] || args[0].toLowerCase() === "list") {
+ api.setMessageReaction("☢️", messageID, () => {}, true);
+
+ const message =
+ "💫 𝐂𝐡𝐨𝐨𝐬𝐞 𝐚𝐧 𝐚𝐥𝐛𝐮𝐦 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐲 𝐁𝐚𝐛𝐲 💫\n" +
+ "✺━━━━━━━◈◉◈━━━━━━━✺\n" +
+ formatOptions(albumOptionsPage1) +
+ `\n✺━━━━━━━◈◉◈━━━━━━━✺\n🎯 | 𝐏𝐚𝐠𝐞 [𝟏/𝟐]\nℹ | 𝐓𝐲𝐩𝐞: ${global.config.PREFIX}album 2 - 𝐧𝐞𝐱𝐭 𝐩𝐚𝐠𝐞\n✺━━━━━━━◈◉◈━━━━━━━✺`;
+
+ await api.sendMessage(
+ { body: message },
+ threadID,
+ (error, info) => {
+ if (!error) {
+ global.client.handleReply.push({
+ name: this.config.name,
+ type: "reply",
+ messageID: info.messageID,
+ author: senderID,
+ link: albumOptionsPage1,
+ });
+ }
+ },
+ messageID
+ );
+ return;
+ }
+
+ const validCategories = [
+ "cartoon", "marvel", "lofi", "sad", "islamic", "funny",
+ "horny", "anime", "love", "baby", "lyrics", "sigma",
+ "aesthetic", "cat", "flower", "freefire", "sex", "girl",
+ "football", "friend", "cricket", "couple", "18plus", "freefire"
+ ];
+
+ const command = args[0].toLowerCase();
+
+ if (!validCategories.includes(command)) {
+ return api.sendMessage(
+ "❌ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐲! 𝐓𝐲𝐩𝐞 '/album' 𝐭𝐨 𝐬𝐞𝐞 𝐥𝐢𝐬𝐭.",
+ threadID,
+ messageID
+ );
+ }
+
+ return api.sendMessage(
+ `📁 𝐋𝐨𝐚𝐝𝐢𝐧𝐠 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐲: 𝐚𝐥𝐛𝐮𝐦 - ${command}...`,
+ threadID,
+ messageID
+ );
+};
+
+module.exports.handleReply = async function ({ api, event, handleReply }) {
+ api.unsendMessage(handleReply.messageID);
+
+ const adminID = "100015168369582";
+ const replyNum = parseInt(event.body);
+ if (isNaN(replyNum)) {
+ return api.sendMessage("❌ 𝐏𝐥𝐞𝐚𝐬𝐞 𝐫𝐞𝐩𝐥𝐲 𝐰𝐢𝐭𝐡 𝐚 𝐯𝐚𝐥𝐢𝐝 𝐧𝐮𝐦𝐛𝐞𝐫.", event.threadID, event.messageID);
+ }
+
+ const categories = [
+ "funny", "islamic", "sad", "anime", "cartoon",
+ "love", "horny", "couple", "flower", "marvel",
+ "aesthetic", "sigma", "lyrics", "cat", "18plus",
+ "freefire", "football", "girl", "friend", "cricket"
+ ];
+
+ if (replyNum < 1 || replyNum > categories.length) {
+ return api.sendMessage("❌ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐬𝐞𝐥𝐞𝐜𝐭𝐢𝐨𝐧.", event.threadID, event.messageID);
+ }
+
+ const selectedCategory = categories[replyNum - 1];
+
+ if (
+ (selectedCategory === "horny" || selectedCategory === "18plus") &&
+ event.senderID !== adminID
+ ) {
+ return api.sendMessage("🚫 𝐘𝐨𝐮 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐚𝐮𝐭𝐡𝐨𝐫𝐢𝐳𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐲.", event.threadID, event.messageID);
+ }
+
+ const captions = {
+ funny: "🤣 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐅𝐮𝐧𝐧𝐲 𝐯𝐢𝐝𝐞𝐨",
+ islamic: "😇 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐯𝐢𝐝𝐞𝐨",
+ sad: "🥺 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐒𝐚𝐝 𝐯𝐢𝐝𝐞𝐨",
+ anime: "😘 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐀𝐧𝐢𝐦𝐞 𝐯𝐢𝐝𝐞𝐨",
+ cartoon: "😇 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐂𝐚𝐫𝐭𝐨𝐨𝐧 𝐯𝐢𝐝𝐞𝐨",
+ love: "😇 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐋𝐨𝐯𝐞 𝐯𝐢𝐝𝐞𝐨",
+ horny: "🥵 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐇𝐨𝐫𝐧𝐲 𝐯𝐢𝐝𝐞𝐨",
+ couple: "❤️ > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐂𝐨𝐮𝐩𝐥𝐞 𝐯𝐢𝐝𝐞𝐨",
+ flower: "🌸 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐅𝐥𝐨𝐰𝐞𝐫 𝐯𝐢𝐝𝐞𝐨",
+ marvel: "🎯 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐌𝐚𝐫𝐯𝐞𝐥 𝐯𝐢𝐝𝐞𝐨",
+ aesthetic: "🎀 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐀𝐞𝐬𝐭𝐡𝐞𝐭𝐢𝐜 𝐯𝐢𝐝𝐞𝐨",
+ sigma: "🐤 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐒𝐢𝐠𝐦𝐚 𝐯𝐢𝐝𝐞𝐨",
+ lyrics: "🥰 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐋𝐲𝐫𝐢𝐜𝐬 𝐯𝐢𝐝𝐞𝐨",
+ cat: "🐱 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐂𝐚𝐭 𝐯𝐢𝐝𝐞𝐨",
+ "18plus": "🔞 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝟏𝟖+ 𝐯𝐢𝐝𝐞𝐨",
+ freefire: "🎮 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐅𝐫𝐞𝐞𝐟𝐢𝐫𝐞 𝐯𝐢𝐝𝐞𝐨",
+ football: "⚽ > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐅𝐨𝐨𝐭𝐛𝐚𝐥𝐥 𝐯𝐢𝐝𝐞𝐨",
+ girl: "👧 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐆𝐢𝐫𝐥 𝐯𝐢𝐝𝐞𝐨",
+ friend: "👫 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐅𝐫𝐢𝐞𝐧𝐝𝐬 𝐯𝐢𝐝𝐞𝐨",
+ cricket: "🏏 > 𝐍𝐚𝐰 𝐁𝐚𝐛𝐲 𝐂𝐫𝐢𝐜𝐤𝐞𝐭 𝐯𝐢𝐝𝐞𝐨"
+ };
+
+ try {
+ const res = await axios.get(`${BASE_API_URL}/album?type=${selectedCategory}`);
+ const mediaUrl = res.data.data;
+
+ if (!mediaUrl) {
+ return api.sendMessage("⚠️ 𝐍𝐨 𝐜𝐨𝐧𝐭𝐞𝐧𝐭 𝐟𝐨𝐮𝐧𝐝 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐲.", event.threadID, event.messageID);
+ }
+
+ const response = await axios({
+ method: 'get',
+ url: mediaUrl,
+ responseType: 'stream'
+ });
+
+ const filename = path.basename(mediaUrl).split("?")[0];
+ const filePath = path.join(__dirname, "cache", `${Date.now()}_${filename}`);
+ const writer = fs.createWriteStream(filePath);
+
+ response.data.pipe(writer);
+
+ writer.on('finish', () => {
+ api.sendMessage({
+ body: captions[selectedCategory] || `🎬 𝐍𝐨𝐰 𝐁𝐚𝐛𝐲 ${selectedCategory} 𝐜𝐨𝐧𝐭𝐞𝐧𝐭`,
+ attachment: fs.createReadStream(filePath)
+ }, event.threadID, () => fs.unlinkSync(filePath), event.messageID);
+ });
+
+ writer.on('error', (err) => {
+ console.error("Write Error:", err);
+ api.sendMessage("❌ 𝐅𝐚𝐢𝐥𝐞𝐝 𝐭𝐨 𝐬𝐞𝐧𝐝 𝐯𝐢𝐝𝐞𝐨.", event.threadID, event.messageID);
+ });
+
+ } catch (err) {
+ console.error("Axios Error:", err.message);
+ return api.sendMessage("❌ 𝐒𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐰𝐞𝐧𝐭 𝐰𝐫𝐨𝐧𝐠. 𝐓𝐫𝐲 𝐚𝐠𝐚𝐢𝐧!", event.threadID, event.messageID);
+ }
+};
