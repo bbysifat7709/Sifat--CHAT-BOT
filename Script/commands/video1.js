@@ -1,5 +1,5 @@
 module.exports.config = {
-  name: "video",
+  name: "video1",
   version: "1.0.0",
   hasPermission: 2,
   credits: "MR JUWEL",
