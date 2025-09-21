@@ -5,7 +5,7 @@ module.exports.config = {
   name: "autoreply",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "MR JUWEL", // ক্রেডিট চেঞ্জ করলে ফাইল অফ করে দিবো 
+  credits: "Tamim Khan", // ক্রেডিট চেঞ্জ করলে ফাইল অফ করে দিবো 
   description: "Universal no-prefix auto reply system",
   commandCategory: "no prefix",
   usages: "auto",
