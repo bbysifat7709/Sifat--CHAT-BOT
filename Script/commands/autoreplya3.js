@@ -15,9 +15,9 @@ module.exports.config = {
 // এখানে সব trigger word এবং reply message যোগ করো
 const replies = [
   {
-    triggers: ["fuck", "fuck you", "pakyu", "pak you", "pak u", "pak yu"],
+    triggers: ["রিয়া", "রিয়া আছো", "রিয়া কই", "Riya", "Riya koy", "Riya acho"],
     message: {
-      body: "F you too",
+      body: "𝗔𝗰𝗵𝗶 😘𝗝𝗮𝗻𝗻 𝗕𝗹𝗼 𝗸𝗶🥰 𝗯𝗼𝗹𝗯𝗮",
       attachment: fs.existsSync(path.join(__dirname, "noprefix", "fuck.gif"))
         ? fs.createReadStream(path.join(__dirname, "noprefix", "fuck.gif"))
         : null
