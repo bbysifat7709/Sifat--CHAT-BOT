@@ -10,7 +10,7 @@ install fork.js module.exports.config = {
 };
 
 const REPOS = [
- { owner: "MR-JUWEL-999", repo: "BD-BOT-TEAM-999" },
+ { owner: "mrjuwelbot", repo: "MR-JUWEL-CHAT-BOT" },
 ];
 
 const SETUP_VIDEOS = [
