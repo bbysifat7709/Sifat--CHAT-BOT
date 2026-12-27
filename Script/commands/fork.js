@@ -1,24 +1,24 @@
-install fork.js module.exports.config = {
- name: "fork",
- version: "2.2.0",
- hasPermssion: 0,
- credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
- description: "Stable fork system with live GitHub stats card",
- commandCategory: "other",
- usages: "fork",
- cooldowns: 3,
+module.exports.config = {
+  name: "fork",
+  version: "2.2.0",
+  hasPermssion: 0,
+  credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  description: "Fork repo link and setup video",
+  commandCategory: "other",
+  usages: "fork",
+  cooldowns: 3,
 };
 
 const REPOS = [
- { owner: "mrjuwelbot", repo: "MR-JUWEL-CHAT-BOT" },
+  { owner: "mrjuwelbot", repo: "MR-JUWEL-CHAT-BOT" },
 ];
 
 const SETUP_VIDEOS = [
- "https://youtu.be/GFmo9oLn6sI",
+  "https://youtu.be/GFmo9oLn6sI",
 ];
 
 module.exports.run = async function ({ api, event }) {
- const msg = `
+  const msg = `
 🔥 𝗚𝗢𝗔𝗧 𝗠𝗜𝗥𝗔𝗜 𝗠𝗜𝗫 🔥
 
 ━━━━━━━━━━━━━━━━━━━━━━
@@ -27,15 +27,15 @@ module.exports.run = async function ({ api, event }) {
 ━━━━━━━━━━━━━━━━━━━━━━
 `;
 
- const repoLinks = REPOS
- .map((r, i) => `${i + 1}. https://github.com/${r.owner}/${r.repo}`)
- .join("\n");
+  const repoLinks = REPOS
+    .map((r, i) => `${i + 1}. https://github.com/${r.owner}/${r.repo}`)
+    .join("\n");
 
- const videoLinks = SETUP_VIDEOS
- .map((v, i) => `${i + 1}. ${v}`)
- .join("\n");
+  const videoLinks = SETUP_VIDEOS
+    .map((v, i) => `${i + 1}. ${v}`)
+    .join("\n");
 
- const linkMsg = `📌 𝗥𝗘𝗣𝗢 𝗟𝗜𝗡𝗞:\n${repoLinks}\n\n🎬 𝗦𝗘𝗧-𝗨𝗣 𝗩𝗜𝗗𝗘𝗢:\n${videoLinks}`;
+  const linkMsg = `📌 𝗥𝗘𝗣𝗢 𝗟𝗜𝗡𝗞:\n${repoLinks}\n\n🎬 𝗦𝗘𝗧-𝗨𝗣 𝗩𝗜𝗗𝗘𝗢:\n${videoLinks}`;
 
- return api.sendMessage(msg + "\n" + linkMsg, event.threadID, event.messageID);
+  return api.sendMessage(msg + "\n" + linkMsg, event.threadID, event.messageID);
 };
