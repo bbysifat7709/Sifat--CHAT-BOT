@@ -9,7 +9,7 @@ module.exports.config = {
 };
 
 const videoLink = "https://youtu.be/GFmo9oLn6sI?si=_ndcquh-INs14CVo";
-const repoLink = "https://github.com/MR-JUWEL-999/BD-BOT-TEAM-999";
+const repoLink = "https://github.com/mrjuwelbot/MR-JUWEL-CHAT-BOT.git";
 
 module.exports.run = async function ({ api, event }) {
 
