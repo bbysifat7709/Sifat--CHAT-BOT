@@ -45,18 +45,27 @@ function withTimeout(promise, ms) {
 }
 
 function loginFca(appState, callback) {
+  // FIX: FCA কোনো উত্তর না দিলে ২ মিনিট পর ব্যর্থ ধরা হবে (নাহলে রিকানেক্ট চিরকাল আটকে থাকে)
+  let done = false;
+  const finish = (err, api) => {
+    if (done) return;
+    done = true;
+    clearTimeout(timer);
+    callback(err, api);
+  };
+  const timer = setTimeout(() => finish(new Error("Login timeout (no response in 120s)")), 120000);
   try {
     fca({ appState }, getFCAOptions(), (err, api) => {
-      if (err) return callback(err);
+      if (err) return finish(err);
       try {
         normalizeApi(api);
       } catch (e) {
         logger("API normalization warning: " + errorText(e), "warn");
       }
-      callback(null, api);
+      finish(null, api);
     });
   } catch (e) {
-    callback(e);
+    finish(e);
   }
 }
 
@@ -127,6 +136,8 @@ module.exports = function fcaLogin(loginData, callback) {
   let apiInstance = null;
   let isShuttingDown = false;
   let loginAttempt = 0;
+  let lastEventAt = Date.now(); // শেষ কখন ফেসবুক থেকে কিছু এসেছে
+  let downSince = null;
 
   const envOnlyCredentials = !existsSync(appStatePath) && !!loadAppStateFromEnv();
 
@@ -227,6 +238,7 @@ module.exports = function fcaLogin(loginData, callback) {
             safeReconnect("listener reported a dead session");
           }
         } else {
+          lastEventAt = Date.now();
           monitor.markActivity();
           if (!monitor.isConnected()) {
             monitor.markConnected("traffic resumed");
@@ -695,6 +707,22 @@ module.exports = function fcaLogin(loginData, callback) {
     monitor.stop();
     await stopListenerHandle(1000);
   }
+
+  // ===== ওয়াচডগ: বট চুপচাপ মরে গেলে নিজে রিস্টার্ট =====
+  // exit কোড 75 = Juwel.js আবার চালু করে, আর আপটাইমও ঠিক থাকে
+  const IDLE_LIMIT = (Number(process.env.WATCHDOG_IDLE_HOURS) || 3) * 3600000;
+  setInterval(() => {
+    if (isShuttingDown || !storedListenCallback) return;
+    const now = Date.now();
+    if (isSocketConnected() === false) downSince = downSince || now;
+    else downSince = null;
+    const down = downSince && now - downSince > 10 * 60000;
+    const idle = now - lastEventAt > IDLE_LIMIT;
+    if (down || idle) {
+      logger("[WATCHDOG] " + (down ? "MQTT ১০ মিনিটের বেশি বন্ধ" : "অনেকক্ষণ কোনো ইভেন্ট আসেনি") + " — বট রিস্টার্ট হচ্ছে", "warn");
+      process.exit(75);
+    }
+  }, 60000);
 
   process.once('SIGINT', shutdown);
   process.once('SIGTERM', shutdown);
